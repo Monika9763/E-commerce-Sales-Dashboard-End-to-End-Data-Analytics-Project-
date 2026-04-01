@@ -1,2 +1,20 @@
-# E-commerce-Sales-Dashboard-End-to-End-Data-Analytics-Project-
-End-to-end data analytics project using SQL, Python, and Power BI to transform raw e-commerce data into actionable insights. Includes data cleaning with Pandas, interactive dashboard creation, and advanced DAX-based Market Basket Analysis (Support, Confidence, Lift).
+Project Overview
+This project demonstrates an end-to-end data analytics workflow where raw e-commerce data is transformed into actionable business insights using SQL, Python, and Power BI.
+
+Project Workflow
+- Data Extraction & Storage: SQL  
+- Data Cleaning & Transformation: Python (Pandas, NumPy)  
+- Data Visualization & Dashboarding: Power BI  
+
+Key Features
+  Sales, Orders, and Revenue Analysis  
+  Top Categories and Product Performance  
+  Seller Performance & Customer Review Insights  
+  Market Basket Analysis (Support, Confidence, Lift)  
+  Q&A Feature for Self-Service Analytics  
+ 
+ Tech Stack
+- SQL  
+- Python (Pandas, NumPy)  
+- Power BI  
+- DAX  
