@@ -17,4 +17,8 @@ Key Features
 - SQL  
 - Python (Pandas, NumPy)  
 - Power BI  
-- DAX  
+- DAX
+
+ 📊 Power BI Dashboard
+
+View Interactive Dashboard: [View Dashboard](https://tinyurl.com/4uea7a3m)
